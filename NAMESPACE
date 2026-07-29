@@ -1,0 +1,9 @@
+#useDynLib(MXM, .registration = TRUE)
+
+importFrom("stats", quantile)
+importFrom("Hmisc", rcorr.cens)
+importFrom("Rfast", colaucs, auc, colmeans, colsums)
+importFrom("rangen", Sample.int)
+
+exportPattern("^[[:alpha:]]+")
+exportPattern("^[^\\.]")
